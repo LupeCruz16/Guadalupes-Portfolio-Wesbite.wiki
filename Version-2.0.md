@@ -10,7 +10,7 @@ A challenge I faced while redesigning my website was the fact that I would have 
 
 After all of that was said and done I came out with my Version 2.0 website
 
-# Version 2.0 Website
+# Portfolio Version 2.0
 
 ![image](https://github.com/LupeCruz16/Guadalupes-Portfolio-Wesbite/assets/113732018/d5f21514-afb6-47f9-b7c0-e32c304925c4)
 
